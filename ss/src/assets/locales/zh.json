@@ -1,0 +1,24 @@
+{
+    "welcome": "欢迎",
+    "about": "关于我们",
+    "contact": "联系",  
+    "home": "首页",
+    "foodMenu": "菜单",
+    "aboutUs": "关于我们",
+    "settings": "设置",
+    "profile": "个人资料",
+    "logout": "登出",
+    "login": "登录",
+    "register": "注册",
+    "dashboard": "仪表盘",
+    "help": "帮助",
+    "search": "搜索",
+    "notifications": "通知",
+
+    "english": "英语",
+    "khmer": "高棉语",
+    "chinese": "中文",
+
+    "pageNotFound": "页面未找到",
+    "serviceUnavailable": "服务不可用。请稍后再试。"
+}

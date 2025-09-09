@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gen-Tech Vintage</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f8fdfc;
+      color: #333;
+    }
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(to bottom, #89a4b1, #5a7a8c);
+      color: white;
+      padding: 20px 50px;
+    }
+    header .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 16px;
+    }
+    .logo {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 30px;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      padding: 40px 50px;
+      color: white;
+    }
+    .hero-text h1 {
+      font-size: 52px;
+      margin-bottom: 10px;
+    }
+    .hero-text p {
+      margin-bottom: 20px;
+    }
+    .hero-buttons a {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-right: 15px;
+      background: white;
+      color: #333;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    section {
+      padding: 100px 100px;
+    }
+    h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .product-list {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 8px;
+      padding: 10px;
+      width: 160px;
+      text-align: center;
+      flex: 0 0 auto;
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .product p {
+      margin: 5px 0;
+    }
+    .search-bar {
+      display: flex;
+      margin: 20px 0;
+    }
+    .search-bar input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px 0 0 5px;
+    }
+    .search-bar button {
+      padding: 10px 20px;
+      background: #0d3e53;
+      color: white;
+      border: none;
+      border-radius: 0 5px 5px 0;
+    }
+    .banner {
+      background: #e6e6e6;
+      padding: 30px;
+      text-align: center;
+      font-size: 18px;
+      margin: 30px 0;
+    }
+    .contact {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .contact-info, .map {
+      flex: 1;
+      min-width: 300px;
+    }
+    .contact-info {
+      padding: 20px;
+    }
+    .map iframe {
+      width: 100%;
+      height: 200px;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="top-bar">
+        <nav>
+          <a href="#">Shop</a>
+          <a href="#">Products</a>
+          <a href="#">Fertilizer</a>
+          <a href="#">Guide</a>
+        </nav>
+        <div class="logo">Gen-Tech Vintage</div>
+        <div>🔍 👤 🛒</div>
+      </div>
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Old Things,<br>New Style</h1>
+          <p>We sell cool old things. They are special and make your room look great.</p>
+          <div class="hero-buttons">
+            <a href="#">Shop Now</a>
+            <a href="#">See More →</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://www.independent.com/wp-content/uploads/2023/05/Lazy-Eye.jpg?resize=1024%2C768" alt="Hero Image" width="300">
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured <a href="#" style="float:right; font-size: 14px;">view all</a></h2>
+      <div class="product-list">
+        <div class="product">
+          <img src="https://baccabucci.com/cdn/shop/files/14_15a36780-6940-4da5-acf5-7b502aa8b540.jpg?v=1738828698" alt="shirt1">
+          <p>One piece Oversize</p>
+          <p>$2.5</p>
+          <button>Buy</button>
+        </div>
+        <div class="product">
+          <img src="https://www.bonkerscorner.com/cdn/shop/files/Bonkerscorner_Black-nirvana_oversized-tshirt6.jpg?v=1730111290" alt="nirvana">
+          <p>Nirvana Oversize</p>
+          <p>$4.5</p>
+          <button>Buy</button>
+        </div>
+        <div class="product">
+          <img src="https://media.wired.com/photos/611c5312798f0e2c853b702f/1:1/w_993,h_993,c_limit/Gear-Cargo-Pants-are-Back-1302952122.jpg" alt="cargo">
+          <p>Cargo size L</p>
+          <p>$5.2</p>
+          <button>Buy</button>
+        </div>
+        <div class="product">
+          <img src="https://thefeelz.store/cdn/shop/files/harajuku-y2k-pink-bag.jpg?v=1730713392" alt="y2k">
+          <p>Y2K bag</p>
+          <p>$5</p>
+          <button>Buy</button>
+        </div>
+        <div class="product">
+          <img src="https://ih1.redbubble.net/image.5675066167.3556/ssrco,essential_tee,womens_01,101010:01c5ca27c6,front,product_square,x600.1.jpg" alt="hel">
+          <p>Helstar</p>
+          <p>$15</p>
+          <button>Buy</button>
+        </div>
+        <div class="product">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLfr8MlHy7x2yDRiVxoNMzLJ0oUXiRmjne_aHxSMp_a__hCu-o3gcBGq4_6xO9PlGQxFA&usqp=CAU" alt="help">
+          <p>Helstar pant</p>
+          <p>$15</p>
+          <button>Buy</button>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: #edfbf9">
+      <div class="search-bar">
+        <input type="text" placeholder="Search...">
+        <button>🔍</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>New Arrivals <a href="#" style="float:right; font-size: 14px;">view all</a></h2>
+      <div class="product-list">
+        <div class="product"><img src="https://media.boohoo.com/i/boohoo/bmm56988_white_xl/male-white-plus-pour-homme-y2k-star-print-t-shirt/?w=900&qlt=default&fmt.jp2.qlt=70&fmt=auto&sm=fit" alt="new1"></div>
+        <div class="product"><img src="https://scene7.zumiez.ca/is/image/zumiez/192957-CA" alt="new2"></div>
+        <div class="product"><img src="https://y2k-wave.com/cdn/shop/files/1_8c5f00a7-8cad-4e78-97fd-834fd983d388.png?v=1730856070" alt="new3"></div>
+        <div class="product"><img src="https://m.media-amazon.com/images/I/81czFKOUEnL._UY1000_.jpg" alt="new4"></div>
+        <div class="product"><img src="https://y2k-wave.com/cdn/shop/files/1_7d599590-9152-4d63-9ca2-fa482621b30d.png?v=1701176455" alt="new5"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Best Seller <a href="#" style="float:right; font-size: 14px;">more →</a></h2>
+      <div class="product-list">
+        <div class="product"><img src="https://y2k-wave.com/cdn/shop/files/11_307d6dd3-a592-46d0-b7aa-fbae227a194f_800x.png?v=1701176454" alt="best1"></div>
+        <div class="product"><img src="https://y2k-clothing.us/cdn/shop/products/rhinestone-y2k-jacket_288x.jpg?v=1680996848" alt="best2"></div>
+        <div class="product"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZu8VuuLckOV2cLRPdLjuA4JInv3OXvojQlA&s" alt="best3"></div>
+      </div>
+    </section>
+
+    <div class="banner">
+      <strong>FREE SHIPPING SERVICES</strong><br>
+      <small>*only for the same region</small><br>
+      📞 +855-60-271-125 | ✉ gtech@vjn.com
+    </div>
+
+    <section class="contact">
+      <div class="contact-info">
+        <h3>Visit us</h3>
+        <p>Street 16, Camko, Phnom Penh, Cambodia</p>
+        <p><strong>Open day:</strong> 11am–5:30pm everyday</p>
+        <a href="#" style="color: #fff; background: #0d3e53; padding: 10px 20px; display:inline-block; margin-top:10px; border-radius:5px; text-decoration: none;">GET DIRECTIONS</a>
+      </div>
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.512667472152!2d104.882645!3d11.559585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109512b0ef95f7b%3A0xc87093e4f3e7ef0c!2sCamko%20City!5e0!3m2!1sen!2skh!4v1620999999999!5m2!1sen!2skh" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

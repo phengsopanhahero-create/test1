@@ -1,0 +1,26 @@
+{
+    "welcome": "Welcome",
+    "about": "About Us",
+    "contact": "Contact",
+    "home": "Home",
+    "foodMenu": "Food Menu",
+    "aboutUs": "About Us",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "help": "Help",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+
+    "english": "English",
+    "khmer": "Khmer",
+    "chinese": "Chinese",
+
+    "pageNotFound": "Page Not Found",
+    "serviceUnavailable": "Service Unavailable. Please try again later."
+}
+
+    

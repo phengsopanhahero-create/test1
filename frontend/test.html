@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        body{
+            background-color: rgb(168, 198, 243);
+            display: grid;
+            place-content: center;
+            height: 100vh;
+
+        }
+        .all {
+            display: flex;
+            height: 40vh;
+            max-width: 700px;
+            background-color: rgb(215, 231, 246);
+            border-radius: 10px;
+        }
+        .write{
+            padding: 1rem 2rem;
+            flex-direction: column;
+            justify-content: center;
+            gap: 2rem;
+        }
+        .title{
+            font-family: "Monterrat", sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.5rem;
+            font-weight: 500;
+            color: rgb(0, 67, 126);
+        }
+        .titletwo {
+            font-family: "Fraunces",serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 2.5rem;
+        }
+        .para{
+            font-size: 1rem;
+            font-family: "Monterrat", sans-serif;
+            color: rgb(109, 109, 109);
+            line-height: 1.5rem;
+        }
+        .box{
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .now{
+            font-family: "Fraunces", serif;
+            font-size: 2rem;
+            color: green;
+        }
+        .then{
+            text-decoration: line-through;
+            font-family: "Montserrat", sans-serif;
+            color: rgb(155, 154, 154);
+        }
+        .probt{
+            border: none;
+            padding: 1rem 0rem;
+            width: 200px;
+            background-color: darkgreen;
+            color: aliceblue;
+            font-size: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="all">
+        <div class="imga">
+            <img src="https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwdb82d1d3/Y0998004/Y0998004_C099600456_E02_GHC.jpg?sw=800" 
+            style="width: 800px;" />
+
+        </div>
+        <div class="write">
+            <h3 class="title">Perfume</h3>
+            <h1 class="titletwo">Sauvage Parfum</h1>
+            <p class="para">Sauvage Parfum is a highly concentrated interpretation 
+                of Sauvage with an extreme freshness bathed in warm oriental 
+                tones and an animal beauty that comes to life on the skin.</p>
+            <div class="box">
+                <span class="now">$149.99</span>
+                <span class="then">$165.00</span>
+
+            </div>
+            <button class="probt">
+                <span>Add To Cart</span>
+                <img src="https://cdn0.iconfinder.com/data/icons/online-shopping-fill-shoppers-features/512/Add_to_cart-1024.png"
+                style="width: 30px;"/>
+                
+            </button>
+        </div>
+
+    </div>
+</body>
+</html>

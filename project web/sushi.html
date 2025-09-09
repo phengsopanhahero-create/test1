@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sushiman</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #f37171;
+    }
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+        font-weight: 600;
+    }
+    header nav a {
+        margin-left: 30px;
+        text-decoration: none;
+        color: #222;
+        font-size: 14px;
+    }
+    main {
+        display: flex;
+        height: 90vh;
+    }
+    .left {
+        background: #f65c5c;
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+    }
+    .left img {
+        width: 250px;
+        position: relative;
+        z-index: 1;
+    }
+    .left .japan-text {
+        position: absolute;
+        left: 20px;
+        bottom: 30px;
+        writing-mode: vertical-rl;
+        font-size: 32px;
+        font-weight: bold;
+        background: rgba(255,255,255,0.2);
+        padding: 10px;
+        color: white;
+    }
+    .right {
+        background: #fdf5e9;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 60px;
+    }
+    .right h1 {
+        font-size: 48px;
+        line-height: 1.2;
+        margin-bottom: 20px;
+        color: #222;
+    }
+    .right p {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 30px;
+        max-width: 400px;
+    }
+    .btns {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .btns a {
+        padding: 14px 28px;
+        background: black;
+        color: white;
+        border-radius: 50px;
+        font-size: 14px;
+        text-decoration: none;
+    }
+    .btns a.secondary {
+        background: none;
+        color: black;
+    }
+    /* ABOUT SECTION */
+.about {
+    display: flex;
+    min-height: 70vh;
+}
+.about .left {
+    background: #fff;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.about .left img {
+    width: 150px;
+}
+.about .right {
+    background: #fdf1e5;
+    width: 50%;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.about .right small {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.about .right h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.about .right p {
+    font-size: 16px;
+    color: #555;
+}
+.learn-btn {
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: black;
+    color: white;
+    border-radius: 50px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* DISCOVER SECTION */
+.discover {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    min-height: 100vh;
+    position: relative;
+}
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    position: relative;
+    flex-direction: column;
+}
+.light-bg {
+    background: #fdf1e5;
+    align-items: flex-start;
+}
+.box h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.box small {
+    color: #888;
+    font-size: 14px;
+}
+.box p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+.box ul {
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 20px;
+}
+.box ul li::before {
+    content: "✔";
+    color: #b94e4e;
+    margin-right: 6px;
+}
+.center-btn {
+    background: black;
+    color: white;
+    padding: 50px;
+    border-radius: 50%;
+    font-size: 14px;
+    text-align: center;
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+.newsletter-container {
+            width: 100%;
+            text-align: center;
+            padding: 40px;
+            background-color: #fdf1e5;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .straight-line {
+            font-size: 24px;
+            color: #ff5252;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .newsletter-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        
+        .email-input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .get-started-btn {
+            background-color: #ff5252;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .get-started-btn:hover {
+            background-color: #e04848;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 40px;
+            color: #333;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #666;
+            letter-spacing: 1px;
+        }
+        
+        .nav-links a:hover {
+            color: #ff5252;
+        }
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo" style="color: #fdf5e9;">SUSHIMAN</div>
+    <nav>
+        <a href="#">MENU</a>
+        <a href="#">FOOD</a>
+        <a href="#">SERVICES</a>
+        <a href="#">ABOUT US</a>
+    </nav>
+</header>
+
+<main>
+    <div class="left">
+        <div class="japan-text">日本食</div>
+        <img src="https://cdn2.iconfinder.com/data/icons/smashicons-gastronomy-yellow-vol-1/59/41_-Sushi-_gastronomy_food_cooking-1024.png"
+             alt="sushi" style="width: 300px; height: 300px;"/>
+    </div>
+    <div class="right">
+        <h1>Feel the taste<br>of Japanese foods</h1>
+        <p>Feel the taste of the most popular Japanese foods from anywhere and anytime.</p>
+        <div class="btns">
+            <a href="#">Order Now</a>
+            <a href="#" class="secondary">How to Order</a>
+        </div>
+    </div>
+</main>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="about">
+    <div class="left">
+        <img src="https://cdn2.iconfinder.com/data/icons/food-drink-10/24/food-drink-26-1024.png" alt="Salmon">
+        <img src="https://cdn0.iconfinder.com/data/icons/fastfood-29/64/sushi-chopsticks-salmon-japanese-food-japan-roll-1024.png" alt="Shrimp Sushi">
+    </div>
+    <div class="right">
+        <small>About Us / 私たちに関しては</small>
+        <h2>Our mission is to bring true Japanese flavours to you.</h2>
+        <p>We will continue to provide the experience of Omotenashi, the Japanese mindset of hospitality, with our shopping and dining for our customers.</p>
+        <a href="#" class="learn-btn">Learn More →</a>
+    </div>
+</section>
+
+<!-- DISCOVER SECTION -->
+<section class="discover">
+    <div class="box light-bg">
+        <small>What's Trending / トレンド</small>
+        <h3>Japanese Sushi</h3>
+        <p>Feel the taste of the most delicious Sushi here.</p>
+        <ul>
+            <li>Make Sushi</li>
+            <li>Nigiri Sushi</li>
+            <li>Oshizushi</li>
+            <li>Temaki Sushi</li>
+            <li>Uramaki Sushi</li>
+            <li>Inari Sushi</li>
+        </ul>
+    </div>
+    <div class="box">
+        <img src="https://cdn1.iconfinder.com/data/icons/bistro-restaurant-part-i/64/bistro-and-restaurant_9-1024.png" alt="Maki Sushi" width="150">
+    </div>
+    <div class="box">
+        <img src="https://cdn1.iconfinder.com/data/icons/bistro-restaurant-part-i/64/bistro-and-restaurant_37-1024.png" alt="Japanese Tea" width="150">
+    </div>
+    <div class="box light-bg">
+        <small>What's Trending / トレンド</small>
+        <h3>Japanese Drinks</h3>
+        <p>Feel the taste of most delicious Japanese drinks here.</p>
+        <ul>
+            <li>Oruncha</li>
+            <li>Ofukucha</li>
+            <li>Sakura Tea</li>
+            <li>Kombu-cha</li>
+            <li>Aojiru</li>
+            <li>Mugicha</li>
+        </ul>
+    </div>
+    <div class="box center-btn">DISCOVER</div>
+</section>
+<div class="newsletter-container">
+        <h1>Get offers</h1>
+        <div class="straight-line">straight</div>
+        <div class="subtitle">to your inbox</div>
+        
+        <div class="newsletter-title">Sign up for the Sushiman newsletter</div>
+        <input type="email" class="email-input" placeholder="Enter your email address">
+        <button class="get-started-btn">Get Started</button>
+        
+        <div class="logo">SUSHIMAN</div>
+        <div class="nav-links">
+            <a href="#">Menu</a>
+            <a href="#">Food</a>
+            <a href="#">Services</a>
+            <a href="#">About Us</a>
+        </div>
+    </div>
+
+</body>
+</html>
